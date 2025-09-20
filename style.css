@@ -1,0 +1,61 @@
+.child1{
+    display: flex;
+    gap: 10px;
+}
+.child2{
+    display: flex;
+    gap: 20px;
+    margin-top: -13px;
+}
+.child3{
+    margin-top: 5px;
+}
+.preant-child{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    border: 2px solid white ;
+    background-color:#EEEDE7 ;
+}
+.banner{
+   margin-top: 150px;
+   font-size: 30px; 
+}
+.banner-section{
+    display: flex;
+    justify-content: space-around;
+    background-color: #E8E6DE;
+    margin-top: 20px;
+}
+.card{
+    background-color:#8F7D6A1A ;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.main-section{
+     background-color: #F2F2F2;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.main{
+     background-color: #F2F2F2 ;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.main-container{
+    text-align: center;
+    background-color: #F2F2F2;
+}
+.footer{
+    margin-top: 15px;
+    text-align: center;
+
+}
+.last-footer{
+    background-color: #E2DFCF;
+    text-align: center;
+}
